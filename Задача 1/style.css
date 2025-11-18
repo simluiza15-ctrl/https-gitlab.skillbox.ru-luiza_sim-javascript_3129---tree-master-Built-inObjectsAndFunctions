@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #d2d9e2;
+    font-family: 'Arial', sans-serif;
+}
+
+.popup-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.popup {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+}
+
+.popup img {
+    width: 110px;
+}
+
+.popup-title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.popup button {
+    background: #4a90ff;
+    color: #fff;
+    border: none;
+    padding: 10px 22px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.popup button:hover {
+    background: #3a7ae6;
+}
